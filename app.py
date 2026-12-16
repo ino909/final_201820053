@@ -110,7 +110,7 @@ if st.button("대여 수준 예측하기", type="primary"):
 
         st.caption(f"사용 모델: {bundle['model_name']} | 테스트 정확도: {bundle['test_accuracy']:.3f}")
         st.write("판단에 사용한 입력값:")
-        st.dataframe(input_df, hide_index=True, use_container_width=True)
+        st.write(f"요일: {weekday} / 대여소 유형: {station_type} / 거치대 수: {rack_count}개 / 기온: {temp}°C / 강수량: {rain}mm / 풍속: {wind}m/s")
 
 st.divider()
 st.subheader("3. 모델 한계 안내")
